@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Unlearned Recipe Profit
+## Notes: Auctionator crafting estimates on profession, auction house and bag recipe tooltips.
+## Dependencies: Auctionator
+## OptionalDeps: WhatsTraining, AtlasLootClassic
+## Version: 1.1.0
+
+RecipeItems.lua
+Profit.lua
